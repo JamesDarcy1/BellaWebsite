@@ -48,6 +48,13 @@ export type Subscribe = {
     formUrl: string;
 };
 
+export type Enquire = {
+    title?: string;
+    text?: string;
+    formUrl: string;
+    accessKey: string;
+}
+
 export type SiteConfig = {
     website: string;
     logo?: Image;
@@ -65,11 +72,12 @@ export type SiteConfig = {
     postsPerPage?: number;
     recentPostLimit: number;
     projectsPerPage?: number;
+    enquire?: Enquire;
 };
 
 const siteConfig: SiteConfig = {
     website: 'https://example.com',
-    title: 'Space Ahead',
+    title: 'Bella Website',
     description: 'A minimal space-inspired personal blog template built with Astro.js and Tailwind CSS, by Siddhesh Thadeshwar',
     image: {
         src: '/space-ahead-preview.jpeg',
@@ -80,14 +88,14 @@ const siteConfig: SiteConfig = {
             text: 'Home',
             href: withBase('/')
         },
-        {
-            text: 'Blog',
-            href: withBase('/blog')
-        },
-        {
-            text: 'Tags',
-            href: withBase('/tags')
-        },
+        // {
+        //     text: 'Blog',
+        //     href: withBase('/blog')
+        // },
+        // {
+        //     text: 'Tags',
+        //     href: withBase('/tags')
+        // },
         {
             text: 'About',
             href: withBase('/about')
@@ -105,15 +113,15 @@ const siteConfig: SiteConfig = {
         {
             text: 'Contact',
             href: withBase('/contact')
-        },
-        {
-            text: 'RSS Feed',
-            href: withBase('/rss.xml')
-        },
-                {
-            text: 'Sitemap',
-            href: withBase('/sitemap-index.xml')
         }
+        // {
+        //     text: 'RSS Feed',
+        //     href: withBase('/rss.xml')
+        // },
+        //         {
+        //     text: 'Sitemap',
+        //     href: withBase('/sitemap-index.xml')
+        // }
     ],
     socialLinks: [
         {
@@ -130,23 +138,23 @@ const siteConfig: SiteConfig = {
         }
     ],
     hero: {
-        eyebrowText: 'Galaxy of Adventures',
-        title: 'Space Ahead ✨',
+        // eyebrowText: 'Galaxy of Adventures',
+        title: 'About me ✨',
         text: "Written by Astro-naut Sid, a space explorer at Beyond Earth.",
         image: {
             src: '/assets/images/pixeltrue-space-discovery.svg',
             alt: 'A person sitting at a desk in front of a computer'
         },
-        actions: [
-            {
-                text: 'Read Now',
-                href: withBase('/blog')
-            },
-            {
-                text: 'Subscribe',
-                href: '#subscribe'
-            }
-        ]
+        // actions: [
+        //     {
+        //         text: 'Read Now',
+        //         href: withBase('/blog')
+        //     },
+        //     {
+        //         text: 'Subscribe',
+        //         href: '#subscribe'
+        //     }
+        // ]
     },
     about: {
         title: 'About',
@@ -179,6 +187,12 @@ const siteConfig: SiteConfig = {
         title: 'Subscribe to Space Ahead',
         text: 'One update per week. All the latest stories in your inbox.',
         formUrl: '#'
+    },
+    enquire: {
+        formUrl: "https://api.web3forms.com/submit",
+        accessKey: "8ef94809-5178-472b-a530-4a93ba13a12b",
+        title: "Get in Touch",
+        text: "Have a question or enquiry? Send me a message below.",
     },
     blog: {
         description: "Read about my space adventures, explorations and the aliens I've met on my journeys."

@@ -8,6 +8,7 @@ import Button from "../components/Button.astro";
 import { Image } from "astro:assets";
 import heroImage from "../assets/images/pixeltrue-space-discovery.svg";
 import ArrowRight from "../icons/ArrowRight.astro";
+import Enquire from "../components/Enquire.astro";
 
 const allPosts = (await getCollection("blogs")).sort(sortItemsByDateDesc);
 ---
@@ -59,7 +60,8 @@ const allPosts = (await getCollection("blogs")).sort(sortItemsByDateDesc);
       />
     </div>
   </div>
-  <div class="page-content">
+  <Enquire class="my-12 w-full"/>
+  <!-- <div class="page-content">
     <div id="posts" class="flex flex-col items-center justify-center w-full">
       <h2 class="sigmar-ff text-balance pt-0! pb-8!">Recent Stories</h2>
       <div class="flex flex-col gap-8 max-w-full text-left">
@@ -73,5 +75,5 @@ const allPosts = (await getCollection("blogs")).sort(sortItemsByDateDesc);
         View All Posts <ArrowRight class="w-5 h-5 fill-current ml-4" />
       </Button>
     </div>
-  </div>
+  </div> -->
 </MainLayout>
