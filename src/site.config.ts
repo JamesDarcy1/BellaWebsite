@@ -86,7 +86,7 @@ const siteConfig: SiteConfig = {
     headerNavLinks: [
         {
             text: 'Home',
-            href: withBase('/')
+            href: '/'
         },
         // {
         //     text: 'Blog',
@@ -98,21 +98,21 @@ const siteConfig: SiteConfig = {
         // },
         {
             text: 'About',
-            href: withBase('/about')
+            href: '/about'
         },
         {
             text: 'Contact',
-            href: withBase('/contact')
+            href: '/contact'
         }
     ],
     footerNavLinks: [
         {
             text: 'About',
-            href: withBase('/about')
+            href: '/about'
         },
         {
             text: 'Contact',
-            href: withBase('/contact')
+            href: '/contact'
         }
         // {
         //     text: 'RSS Feed',
