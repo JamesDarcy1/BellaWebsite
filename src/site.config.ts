@@ -139,8 +139,9 @@ const siteConfig: SiteConfig = {
     ],
     hero: {
         // eyebrowText: 'Galaxy of Adventures',
-        title: 'About me ✨',
-        text: "Written by Astro-naut Sid, a space explorer at Beyond Earth.",
+        title: 'About me',
+        text: 'I offer psychotherapy for children and young people, helping them explore emotions, build confidence, and develop healthy coping skills. My approach combines talk and play therapy to create a safe and creative space for self-expression. I also support parents in understanding and responding to their child’s emotional needs, providing guidance through challenges such as anxiety, low mood, family transitions, and school pressures.',
+        
         image: {
             src: '/assets/images/pixeltrue-space-discovery.svg',
             alt: 'A person sitting at a desk in front of a computer'
@@ -158,16 +159,16 @@ const siteConfig: SiteConfig = {
     },
     about: {
         title: 'About',
-        text: 'Space Ahead is a blog about space exploration and travel. It is written by Astro-naut Sid, a space explorer at Beyond Earth. Sid is known for his love of adventure and his insatiable curiosity about the universe. He has explored countless planets, discovered new life forms, and made friends with aliens along the way. 🚀',
+        text: 'Hi, I’m Bella, a child psychotherapist dedicated to helping young people understand their emotions, build confidence, and navigate life’s challenges with resilience. \n\nI believe that every child has their own unique way of expressing themselves — sometimes through words, and other times through play, creativity, or silence. My role is to create a safe and supportive space where your child feels truly seen and heard. \nWith a compassionate and gentle approach, I help children explore difficult feelings such as anxiety, sadness, anger, or low self-esteem, while working closely with families to support positive change at home and school. \nI hold a background in child and adolescent psychotherapy and have experience working in both educational and clinical settings. Whether your child is struggling with a recent change, ongoing emotional difficulties, or simply needs someone to talk to, I’m here to help them grow and heal at their own pace.',
     },
     contactInfo: {
         title: 'Contact',
         text: "Hi! Whether you have a question, a suggestion, or just want to share your thoughts, I'm all ears. Feel free to get in touch through any of the methods below:",
-        email: {
-            text: "Drop me an email and I’ll do my best to respond as soon as possible.",
-            href: "mailto:example@example.com",
-            email: "example@example.com"
-        },
+        // email: {
+        //     text: "Drop me an email and I’ll do my best to respond as soon as possible.",
+        //     href: "mailto:example@example.com",
+        //     email: "example@example.com"
+        // },
         socialProfiles: [
             {
                 text: "LinkedIn",
