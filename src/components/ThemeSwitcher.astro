@@ -54,8 +54,8 @@ import Button from "./Button.astro";
     element.classList.toggle("light");
     element.classList.toggle("dark");
 
-    const isDark = element.classList.contains("dark");
-    localStorage.setItem("theme", isDark ? "dark" : "light");
+    const isLight = element.classList.contains("light");
+    localStorage.setItem("theme", isLight ? "light" : "dark");
   };
 
   document
